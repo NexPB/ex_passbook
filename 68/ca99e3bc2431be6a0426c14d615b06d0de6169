@@ -1,0 +1,23 @@
+lib/lower_level/action.ex
+  s_9c5c8c81151533::t_e46b509da2846e 1-16
+lib/pass.ex
+  s_9c5c8c81151533::t_7b190f2171c77d 20,34-35,49,63-64
+test/passbook_pass_test.exs
+  s_9c5c8c81151533::t_e7ab6a491b06a8 4-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "68ca99e3bc2431be6a0426c14d615b06d0de6169",
+  "prompts": {},
+  "sessions": {
+    "s_9c5c8c81151533": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d5f7edd6-6f25-4690-b47d-7c0be1032e90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "NexPB <lorenzo@nexp.be>"
+    }
+  }
+}
