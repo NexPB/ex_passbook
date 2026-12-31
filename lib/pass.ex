@@ -17,6 +17,7 @@ defmodule Passbook.Pass do
     coupon: nil,
     event_ticket: nil,
     generic: nil,
+    poster_generic: nil,
     store_card: nil,
     barcode: nil,
     barcodes: nil,
@@ -30,7 +31,8 @@ defmodule Passbook.Pass do
     logo_text: nil,
     web_service_url: nil,
     authentication_token: nil,
-    nfc: nil
+    nfc: nil,
+    featured_actions: nil
   ]
 
   @type t() :: %__MODULE__{
@@ -44,6 +46,7 @@ defmodule Passbook.Pass do
           coupon: Passbook.PassStructure.t() | nil,
           event_ticket: Passbook.PassStructure.t() | nil,
           generic: Passbook.PassStructure.t() | nil,
+          poster_generic: Passbook.PassStructure.t() | nil,
           store_card: Passbook.PassStructure.t() | nil,
           barcodes: list(Passbook.LowerLevel.Barcode.t()) | nil,
           barcode: Passbook.LowerLevel.Barcode.t() | nil,
@@ -57,7 +60,8 @@ defmodule Passbook.Pass do
           logo_text: String.t() | nil,
           web_service_url: String.t() | nil,
           authentication_token: String.t() | nil,
-          nfc: Passbook.LowerLevel.Nfc.t() | nil
+          nfc: Passbook.LowerLevel.Nfc.t() | nil,
+          featured_actions: list(Passbook.LowerLevel.Action.t()) | nil
         }
 
   @doc """
